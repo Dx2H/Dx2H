@@ -1,0 +1,28 @@
+name: Update Activity
+
+on:
+  schedule:
+    # 每天 UTC 16:00（北京时间 00:00）自动同步一次近期动态
+    - cron: "0 16 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-readme:
+    name: Update README with recent GitHub activity
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update README with recent activity
+        uses: jamesgeorge007/github-activity-readme@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          GH_USERNAME: ${{ github.repository_owner }}
+          MAX_LINES: 5
+          COMMIT_MSG: "chore: update recent activity"
