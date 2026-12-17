@@ -22,7 +22,7 @@ Exploring Huawei Ascend NPU compatibility, custom operator development, and algo
 - `Learning` — 边学边整理 `CANN` / `torch_npu` / `vllm-ascend` 使用过程中遇到的不适配问题与排查笔记。
 - `Practicing` — 练习编写和调试 `Ascend C` 自定义算子，熟悉 `msSanitizer` 与精度、性能比对流程。
 - `Starting Out` — 刚起步整理个人开源仓库，计划陆续沉淀昇腾适配记录、算子练习代码与算法复现笔记。
-- `Open to` — 仍在不断学习成长中，非常欢迎各位前辈与同行交流讨论、指正不足，一起为昇腾生态添砖加瓦。
+- `Open to` — 仍在不断学习成长中，非常欢迎各位前辈交流讨论、指正不足。
 
 #### Stack / 接触与使用的技术
 
